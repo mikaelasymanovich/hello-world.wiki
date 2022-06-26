@@ -5,15 +5,15 @@
 
 # 1. What is a Pueblo Widget?
 
-`<Engineers need to understand the value of contributing their time and effort to this project. Start by providing a concise description of the project and the problem(s) it solves. Next, review the benefits of contributions to Adobe, such as a more agile workforce, increased resiliency of knowledge, and a faster time-to-market. Finally, highlight the benefits to the individual engineer such as learning a new programming language/framework, a greater understanding of use-cases, learnings gained from best-practices and design patterns, working with a great team, and the heightened visibility in the org achieved by contributions.>`
+A Pueblo widget is a UI component that is delivered by the Pueblo application for any home experience. It provides value to the end user by ensuring that their landing experience is relevant and efficient, such as by providing faster ways to get to their work through Quick Access to applications, Recent object instances and discovery of Experience League content to help them work better.
 
 # 2. Why Should You Contribute a Widget?
 
 `<Engineers need to understand the value of contributing their time and effort to this project. Start by providing a concise description of the project and the problem(s) it solves. Next, review the benefits of contributions to Adobe, such as a more agile workforce, increased resiliency of knowledge, and a faster time-to-market. Finally, highlight the benefits to the individual engineer such as learning a new programming language/framework, a greater understanding of use-cases, learnings gained from best-practices and design patterns, working with a great team, and the heightened visibility in the org achieved by contributions.>`
 
 # 3. List of Related Repositories
-https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Pueblo is built on the quarry dashboard framework.
-https://git.corp.adobe.com/frontend/quarry - Quarry contains the dashboard framework leveraged in pueblo and the package where new widgets should be contributed.
+- https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Pueblo is built on the quarry dashboard framework.
+- https://git.corp.adobe.com/frontend/quarry - Quarry contains the dashboard framework leveraged in pueblo and the package where new widgets should be contributed.
 
 # 4. Developer Setup
 1. Join the #pueblo Slack channel.
@@ -21,15 +21,20 @@ https://git.corp.adobe.com/frontend/quarry - Quarry contains the dashboard frame
 2. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development) and instructions for quarry are [here](https://git.corp.adobe.com/frontend/quarry#development).
 
 # 5. Contributing a widget
-
+To speed up the development process, we've included a script to generate the minimum files required for a new widget in the pueblo-widgets package.
+```
+cd packages/@quarry-connected/pueblo-widgets
+yarn generate
+```
+The script will create new files for your widget in the src, tests, stories, and docs folders.
 
 # 5. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - Follow coding guidelines for the project.
 `<Link to the coding guidelines>`
 - Commit changes, including tests, with the "JIRA-ID" in the commit message.
-- Issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID - Jira issue title."
-- Based on the repository settings, it is likely that code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
+- Issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: Jira issue title."
+- Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 - For error handling, you SHALL follow the [Platform Error Code Standard](https://wiki.corp.adobe.com/display/DMSArchitecture/Platform+Error+Codes+Standardization).
 - When working with REST APIs, you SHALL follow the [Platform REST API Guidelines](https://git.corp.adobe.com/pages/experience-platform/api-guidelines/).
 - To onboard your API to Adobe IO, you SHALL following the guidelines outlined [here](https://wiki.corp.adobe.com/pages/viewpage.action?spaceKey=API&title=Client+Resource+Center).
