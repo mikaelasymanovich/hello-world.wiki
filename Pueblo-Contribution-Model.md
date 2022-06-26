@@ -17,10 +17,10 @@ A Pueblo widget is a UI component that is delivered by the Pueblo application fo
 
 # 4. Developer Setup
 1. Join the #pueblo Slack channel.
-2. Clone to pueblo [repository](https://git.corp.adobe.com/exc/pueblo) and fork the quarry [repository](https://git.corp.adobe.com/frontend/quarry).
+2. Clone the pueblo [repository](https://git.corp.adobe.com/exc/pueblo) and fork the quarry [repository](https://git.corp.adobe.com/frontend/quarry).
 2. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development) and instructions for quarry are [here](https://git.corp.adobe.com/frontend/quarry#development).
 
-# 5. Contributing a widget
+# 5. Developing - Contributing a widget
 To speed up the development process, we've included a script to generate the minimum files required for a new widget in the pueblo-widgets package.
 ```
 cd packages/@quarry-connected/pueblo-widgets
@@ -30,8 +30,12 @@ The script will create new files for your widget in the src, tests, stories, and
 
 # 5. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
-- Follow coding guidelines for the project.
-`<Link to the coding guidelines>`
+- All code changes should:
+  - Adhere to our lint by running `yarn lint`.
+  - Be accessible (meets all WCAG 2.1 standards)
+  - Be internationalized (localized into all languages that Pueblo and [Unified Shell support](https://git.corp.adobe.com/exc/unified-shell/blob/master/docs/integration.md#language-support)).
+  - Support both light and dark themes, as switched from the profile menu in the Unified Shell.
+
 - Commit changes, including tests, with the "JIRA-ID" in the commit message.
 - Issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: Jira issue title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
