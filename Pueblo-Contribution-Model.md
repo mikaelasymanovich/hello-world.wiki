@@ -11,16 +11,17 @@
 
 `<Engineers need to understand the value of contributing their time and effort to this project. Start by providing a concise description of the project and the problem(s) it solves. Next, review the benefits of contributions to Adobe, such as a more agile workforce, increased resiliency of knowledge, and a faster time-to-market. Finally, highlight the benefits to the individual engineer such as learning a new programming language/framework, a greater understanding of use-cases, learnings gained from best-practices and design patterns, working with a great team, and the heightened visibility in the org achieved by contributions.>`
 
-# 3. Developer Setup
-1. Join the #pueblo Slack channel.
-2. Setup your local dev by cloning the pueblo repo and forking the quarry repo. Instructions for pueblo are *HERE* and instructions for quarry are *HERE*.
-4. Clone following code repos `<List of git repos to clone>`
-5. Run local build `<build scripts to run>`
-6. `<Anything else specific to your project>`
-
-# 4. List of Related Repositories
+# 3. List of Related Repositories
 https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Pueblo is built on the quarry dashboard framework.
-https://git.corp.adobe.com/frontend/quarry - Quarry contains the dashboard framework leveraged in pueblo and the package which new widgets should be contributed to.
+https://git.corp.adobe.com/frontend/quarry - Quarry contains the dashboard framework leveraged in pueblo and the package where new widgets should be contributed.
+
+# 4. Developer Setup
+1. Join the #pueblo Slack channel.
+2. Clone to pueblo [repository](https://git.corp.adobe.com/exc/pueblo) and fork the quarry [repository](https://git.corp.adobe.com/frontend/quarry).
+2. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development) and instructions for quarry are [here](https://git.corp.adobe.com/frontend/quarry#development).
+
+# 5. Contributing a widget
+
 
 # 5. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
