@@ -21,7 +21,9 @@ A Pueblo widget is a UI component that is delivered by the Pueblo application fo
 2. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development) and instructions for quarry are [here](https://git.corp.adobe.com/frontend/quarry#development).
 
 # 5. Developing - Contributing a widget
-To speed up the development process, we've included a script to generate the minimum files required for a new widget in the pueblo-widgets package.
+New widgets that will be used by pueblo should live in @quarry-connected as part of the pueblo-widgets folder.
+
+To speed up the development process in quarry-connected, we've included a script to generate the minimum files required for a new widget in the pueblo-widgets package.
 ```
 cd packages/@quarry-connected/pueblo-widgets
 yarn generate
