@@ -69,5 +69,5 @@ TO DO
 # 12. Support For the Contributors
 If you need help, please ask your question in the #pueblo slack channel, or reach out to the code owners yourself. If your question is better asked in person, please join the Unified Shell office hours on Thursdays at 9AM PST. Reach out in #unified-shell if you cannot find the meeting.
 
-# 14. Contribute to Improve CONTRIBUTING.md
+# 13. Contribute to Improve CONTRIBUTING.md
 This is a live document. Suggestions, improvements to the guidelines, processes outlined here are always welcome! Please issue a pull requests to make changes to this document.
