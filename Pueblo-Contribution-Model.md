@@ -1,15 +1,14 @@
 # CONTRIBUTING
->  Every project seeking help from the contributors MUST include this file into their git repository and link this page from README.md.
->  Text in `<angular braces>` is project/service specific. Maintainers of the project are required to replace this text with content relevant to their project/service.
->  For a concrete example of how this template was used, see the [contribution-model-template repo](https://git.corp.adobe.com/experience-platform/contribution-model-template). This repo demonstrates GitHub features such as `CODEOWNERS` file, PR/Issue Template files and more which will help you team better communicate and enforce your defined contribution model.
+
+Unified home is a single page application that delivers a dynamic landing page for any application on Unified Shell. Unified Home uses the Quarry [dashboard](https://quarry.corp.adobe.com/documentation/@quarry/dashboard) framework leveraging widgets that can be contributed by any application team. Examples of applications implementing their home experience through unified home include Experience Cloud home (`/home`) and Journey Optimizer home (`/journey-optimizer/home`). The internal name for Unified Home is Pueblo, which is how it is referred to in this document.
 
 # 1. What is a Pueblo Widget?
 
-A Pueblo widget is a UI component that is delivered by the Pueblo application for any home experience. It provides value to the end user by ensuring that their landing experience is relevant and efficient, such as by providing faster ways to get to their work through Quick Access to applications, Recent object instances and discovery of Experience League content to help them work better.
+A Pueblo widget is a UI component that is delivered by the Pueblo application for any home experience. It provides value to the end user by ensuring that their landing experience is relevant and efficient, such as by providing faster ways to get to their work, the ability to view their recent activity, or discovery of Experience League content to help them work better. A pueblo widget should fit into the quarry dashboard framework, meaning that it should be wrapped in a quarry dashboard widget and should adhere to the [spectrum design guidelines](https://spectrum-patterns.corp.adobe.com/page/ec-dashboard-widget/) for widgets.
 
 # 2. Why Should You Contribute a Widget?
 
-`<Engineers need to understand the value of contributing their time and effort to this project. Start by providing a concise description of the project and the problem(s) it solves. Next, review the benefits of contributions to Adobe, such as a more agile workforce, increased resiliency of knowledge, and a faster time-to-market. Finally, highlight the benefits to the individual engineer such as learning a new programming language/framework, a greater understanding of use-cases, learnings gained from best-practices and design patterns, working with a great team, and the heightened visibility in the org achieved by contributions.>`
+A good home experience can transform how a customer uses your product. It can help a user to jump back into their work where they left off, figure out where to start when they receive access to a new product, or learn about upcoming adobe events and promotions. REFERENCE THE UNIFIED HOME TECH TALK AND POWERPOINT. The suggested approach to widget creation is through our shared package in quarry. Contributing a widget in @quarry-connected/ gives your widget team-wide visibility and means that the widget can be used by both unified home and any other application who may need it.
 
 # 3. List of Related Repositories
 - https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Pueblo is built on the quarry dashboard framework and imports widgets from multiple places including @quarry-connected/pueblo-widgets.
