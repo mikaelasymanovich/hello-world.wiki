@@ -29,7 +29,7 @@ yarn generate
 ```
 The script will create new files for your widget in the src, tests, stories, and docs folders.
 
-# 5. Coding Guidelines
+# 6. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - All code changes should:
   - Adhere to our lint by running `yarn lint`.
@@ -43,7 +43,7 @@ The script will create new files for your widget in the src, tests, stories, and
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: Jira issue title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
-# 6. PR Review Process
+# 7. PR Review Process
 The pueblo team (@symanovi @doten) are the codeowners of the pueblo-widgets package in quarry and therefore an approving review is required before any code can be merged. That being said, a member from your scrum team should always review and approve the pull request first.
 
 Once you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) in quarry with the path to your component, i.e. `/packages/@quarry-connected/pueblo-widgets/my-widget            @team-for-my-widget`
@@ -60,21 +60,22 @@ Widgets should be built in a way that optimizes performance and avoids a cumulat
 # 9. Monitoring
 Synthetic checks in New Relic monitor the health of this service. When your application goes live on pueblo, you should work with a #pueblo team member to ensure that scripts are added to New Relic to monitor the availability of your widgets and home page.
 
-# 12. Production Support
+# 10. Production Support
 PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo so likely, the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change.
 
-# 13. Documentation
-## 13.1. Design Docs
+# 11. Documentation
+TO DO
+## 12.1. Design Docs
 `<List all design docs of this project>`
 If your change is bringing any design change, you SHALL update the relevant design document.
 
-## 13.2. API Docs
+## 12.2. API Docs
 `<List all current API docs of this project, and describe how they are auto-generated; if not, what is the process to update the docs>`
 If your change is creating new APIs or updating existing APIs, you SHALL ensure that the API documentation is updated accordingly.
 
-# 14. Support For the Contributors
+# 13. Support For the Contributors
 This section describes how to seek help from the existing contributors and maintainers of the service.
 `<List all the avenues for contributors to seek help. For example, a dedicated slack channel, office hours, etc.>`
 
-# 15. Contribute to Improve CONTRIBUTING.md
+# 14. Contribute to Improve CONTRIBUTING.md
 This is a live document. Suggestions, improvements to the guidelines, processes outlined here are always welcome! Please issue a pull requests to make changes to this document.
