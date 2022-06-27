@@ -65,17 +65,9 @@ PR reviews and test automation are expected to catch most of the issues with you
 
 # 11. Documentation
 TO DO
-## 12.1. Design Docs
-`<List all design docs of this project>`
-If your change is bringing any design change, you SHALL update the relevant design document.
 
-## 12.2. API Docs
-`<List all current API docs of this project, and describe how they are auto-generated; if not, what is the process to update the docs>`
-If your change is creating new APIs or updating existing APIs, you SHALL ensure that the API documentation is updated accordingly.
-
-# 13. Support For the Contributors
-This section describes how to seek help from the existing contributors and maintainers of the service.
-`<List all the avenues for contributors to seek help. For example, a dedicated slack channel, office hours, etc.>`
+# 12. Support For the Contributors
+If you need help, please ask your question in the #pueblo slack channel, or reach out to the code owners yourself. If your question is better asked in person, please join the Unified Shell office hours on Thursdays at 9AM PST. Reach out in #unified-shell if you cannot find the meeting.
 
 # 14. Contribute to Improve CONTRIBUTING.md
 This is a live document. Suggestions, improvements to the guidelines, processes outlined here are always welcome! Please issue a pull requests to make changes to this document.
