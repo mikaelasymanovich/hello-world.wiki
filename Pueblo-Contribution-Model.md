@@ -29,6 +29,8 @@ yarn generate
 ```
 The script will create new files for your widget in the src, tests, stories, and docs folders.
 
+Discuss deploying!!!
+
 # 6. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - All code changes should:
