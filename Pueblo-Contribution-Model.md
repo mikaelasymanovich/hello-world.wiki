@@ -44,8 +44,9 @@ The script will create new files for your widget in the src, tests, stories, and
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
 # 6. PR Review Process
-`<If you have your service/team specific PR Review guidelines, please outline them here. Otherwise please use the guidelines provided in the link below.>`
-https://git.corp.adobe.com/pages/hstack/opendev/code_review_guide.html
+The pueblo team (@symanovi @doten) are the codeowners of the pueblo-widgets package in quarry and therefore an approving review is required before any code can be merged. That being said, a member from your scrum team should always review and approve the pull request first.
+
+Once you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) in quarry with the path to your component, i.e. `/packages/@quarry-connected/pueblo-widgets/my-widget       @team-for-my-widget`
 
 ## 8.1. Unit Tests
 As a contributor, it is your responsibility to add new tests for your feature. Test coverage for the pueblo-widgets component in quarry should not dip below 90%.
