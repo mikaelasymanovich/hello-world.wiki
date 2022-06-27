@@ -38,6 +38,8 @@ The script will create new files for your widget in the src, tests, stories, and
   - Support both light and dark themes, as switched from the profile menu in the Unified Shell.
   - Include 90% test coverage.
   - Use @adobe/exc-app to log metrics to EIM including error information.
+  - Include a storybook entry for each variation of the widget.
+  - Include appropriate documentation updates.
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: Jira issue title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
