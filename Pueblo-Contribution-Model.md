@@ -31,9 +31,13 @@ yarn generate
 ```
 The script will create new files for your widget in the src, tests, stories, and docs folders.
 
+Quarry-connected uses a storybook running within shell as its local environment. To test your widget in pueblo, simply yarn link the quarry connected package to the pueblo repo and run it locally.
+
+# 6. Deploying your widget
+
 Discuss deploying!!!
 
-# 6. Coding Guidelines
+# 7. Coding Guidelines
 - File a JIRA ticket in the `<JIRA Project>` setting `<components>`, `<domain>` and a detailed description of the task with relevant epic links and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - All code changes should:
   - Adhere to our lint by running `yarn lint`.
@@ -47,31 +51,31 @@ Discuss deploying!!!
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: Jira issue title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
-# 7. PR Review Process
+# 8. PR Review Process
 The pueblo team (@symanovi @doten) are the codeowners of the pueblo-widgets package in quarry and therefore an approving review is required before any code can be merged. That being said, a member from your scrum team should always review and approve the pull request first.
 
 Once you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) in quarry with the path to your component, i.e. `/packages/@quarry-connected/pueblo-widgets/my-widget            @team-for-my-widget`
 
-## 8.1. Unit Tests
+## 9.1. Unit Tests
 As a contributor, it is your responsibility to add new tests for your feature. Test coverage for the pueblo-widgets component in quarry should not dip below 90%.
 
-## 8.2. Integration Tests
+## 9.2. Integration Tests
 Integration tests for pueblo are written in cypress and leverage spa-pipeline's [automation framework](https://git.corp.adobe.com/exc/exc-automation-framework). The tests live in the pueblo [repo](https://git.corp.adobe.com/exc/pueblo/tree/main/cypress/integration) and test the home pages and widgets of applications running on pueblo. Once your widget has been committed and published by quarry and imported into pueblo for use on a home page, it is up to you to write integration tests that test the widget.
 
-## 8.4. Performance Tests
+## 9.3. Performance Tests
 Widgets should be built in a way that optimizes performance and avoids a cumulative layout shift on load. If your widget needs to make slow network calls, build the widget in such a way that it will not block the page load (i.e. ghost loading or add a spinner/loading state to the widget). If your widget needs to block page load entirely (e.g. the widget conditionally shows based on a slow network call) discuss with the #pueblo team what the best options are.
 
-# 9. Monitoring
+# 10. Monitoring
 Synthetic checks in New Relic monitor the health of this service. When your application goes live on pueblo, you should work with a #pueblo team member to ensure that scripts are added to New Relic to monitor the availability of your widgets and home page.
 
-# 10. Production Support
+# 11. Production Support
 PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo so likely, the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change.
 
-# 11. Documentation
+# 12. Documentation
 TO DO
 
-# 12. Support For the Contributors
+# 13. Support For the Contributors
 If you need help, please ask your question in the #pueblo slack channel, or reach out to the code owners yourself. If your question is better asked in person, please join the Unified Shell office hours on Thursdays at 9AM PST. Reach out in #unified-shell if you cannot find the meeting.
 
-# 13. Contribute to Improve CONTRIBUTING.md
+# 14. Contribute to Improve CONTRIBUTING.md
 This is a live document. Suggestions, improvements to the guidelines, processes outlined here are always welcome! Please issue a pull requests to make changes to this document.
