@@ -1,6 +1,6 @@
 # CONTRIBUTING
 
-Unified home is a single page application that delivers a dynamic landing page for any application on Unified Shell. Unified Home uses the Quarry [dashboard](https://quarry.corp.adobe.com/documentation/@quarry/dashboard) framework leveraging widgets that can be contributed by any application team. Examples of applications implementing their home experience through unified home include Experience Cloud home (`/home`) and Journey Optimizer home (`/journey-optimizer/home`). The internal name for Unified Home is Pueblo, which is how it is referred to in this document.
+Unified home is a single page application that delivers a dynamic landing page for any application on Unified Shell. Unified Home uses the Quarry [dashboard framework](https://quarry.corp.adobe.com/documentation/@quarry/dashboard), leveraging widgets that can be contributed by any application team. Examples of applications implementing their home experience through unified home include Experience Cloud home (`/home`) and Journey Optimizer home (`/journey-optimizer/home`). The internal name for Unified Home is Pueblo, which is how it is referred to in this document.
 
 # 1. What is a Pueblo Widget?
 
