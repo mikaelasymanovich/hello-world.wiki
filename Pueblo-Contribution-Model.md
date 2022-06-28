@@ -56,6 +56,7 @@ The pueblo team (@symanovi @doten) are the codeowners of the pueblo-widgets pack
 
 Once you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) in quarry with the path to your component, i.e. `/packages/@quarry-connected/pueblo-widgets/my-widget            @team-for-my-widget`
 
+# 9. Tests
 ## 9.1. Unit Tests
 As a contributor, it is your responsibility to add new tests for your feature. Test coverage for the pueblo-widgets component in quarry should not dip below 90%.
 
