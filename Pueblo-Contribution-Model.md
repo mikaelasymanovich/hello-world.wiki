@@ -8,7 +8,7 @@ A Pueblo widget is a UI component that is delivered by the Pueblo application fo
 
 # 2. Why Should You Contribute a Widget?
 
-A good home experience can transform how a customer uses your product. It can help a user to jump back into their work where they left off, figure out where to start when they receive access to a new product, or learn about upcoming adobe events and promotions. REFERENCE THE UNIFIED HOME TECH TALK AND POWERPOINT. The suggested approach to widget creation is through our shared package in quarry. Contributing a widget in @quarry-connected/ gives your widget team-wide visibility and means that the widget can be used by both unified home and any other application who may need it.
+A good home experience can transform how a customer uses your product. It can help a user to jump back into their work where they left off, figure out where to start when they receive access to a new product, or learn about upcoming adobe events and promotions. REFERENCE THE UNIFIED HOME TECH TALK AND POWERPOINT. The recommended approach is to create a widget as part of our shared package in quarry. Contributing a widget in @quarry-connected/ gives your widget team-wide visibility and means that the widget can be used by both unified home and any other application who may need it.
 
 # 3. List of Related Repositories
 - https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Pueblo is built on the quarry dashboard framework and imports widgets from multiple places including @quarry-connected/pueblo-widgets.
