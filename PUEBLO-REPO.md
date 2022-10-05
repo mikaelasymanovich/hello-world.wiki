@@ -76,7 +76,10 @@ To avoid a performance hit for slower loading widgets, Unified shell can prefetc
 # 10. Monitoring
 Synthetic checks in New Relic monitor the health of this service. When your application goes live on pueblo, you should work with a #pueblo team member to ensure that scripts are added to New Relic to monitor the availability of your widgets and home page.
 
-# 11. Production Support
+# 11. Production Support - 
+DOTEN: Should we have a configuration per widget that defines contacts for issues?
+
+CHANGE LOG?
 PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo and it is possible the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change.
 
 # 12. Documentation
