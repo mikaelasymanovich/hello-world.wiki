@@ -19,7 +19,7 @@ The recommended approach to widget creation is to contribute your widget to the 
 # 4. Developer Setup
 1. Join the #pueblo Slack channel.
 2. Clone the pueblo [repository](https://git.corp.adobe.com/exc/pueblo) and fork the quarry [repository](https://git.corp.adobe.com/frontend/quarry).
-2. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development).
+3. Setup your local dev by following the steps for each repo. Instructions for pueblo are [here](https://git.corp.adobe.com/exc/pueblo#development).
 
 # 5. Developing - Contributing a widget
 New widgets that will be used by pueblo should live in widgets folder within pueblo.
@@ -34,14 +34,7 @@ The script will prompt you for the name of your widget and autogenerate files fo
 
 Quarry-connected uses a storybook running within shell as its local environment. If you would like to test your widget in pueblo, simply yarn link the quarry connected package to the pueblo repo and run pueblo locally.
 
-# 6. Deploying your widget
-
-Once your widget is merged to the pueblo repo, it will immediately be available on qa and stage. Pueblo deploys to production on Thursday afternoons in conjunction with Unified Shell. Keep in mind that widgets and related services should be dynamically loaded so that the bundle size grows marginally.
-```
-import {Learn} from '@quarry-connected/pueblo-widgets'; //HEREEEEEE
-```
-
-# 7. Coding Guidelines
+# 6. Coding Guidelines
 - File a JIRA ticket associated with your widget containing a detailed description of the task, relevant epic links, and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - All code changes should:
   - Adhere to our lint by running `yarn lint`.
@@ -51,13 +44,22 @@ import {Learn} from '@quarry-connected/pueblo-widgets'; //HEREEEEEE
   - Include >=90% test coverage.
   - Use @adobe/exc-app to log metrics to EIM including error information.
   - Include appropriate documentation updates.
+  - NO EMPTY WIDGETS? NO LAYOUT SHIFTS?
+
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: JIRA ticket title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
-# 8. PR Review Process
+# 7. PR Review Process
 The pueblo team (`@symanovi` `@doten`) are the codeowners of the pueblo repository, and therefore, an approving review is required before any code can be merged. That being said, a member from your scrum team should always review and approve the pull request first.
 
 If you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) WHEREEEE in quarry with the path to your component, i.e. `/packages/src/pueblo-widgets/my-widget            @team-for-my-widget`
+
+# 8. Deploying your widget
+
+Once your widget is merged to the pueblo repo, it will immediately be available on qa and stage. Pueblo deploys to production on Thursday afternoons in conjunction with Unified Shell. Keep in mind that widgets and related services should be dynamically loaded so that the bundle size grows marginally.
+```
+import {Learn} from '@quarry-connected/pueblo-widgets'; //HEREEEEEE
+```
 
 # 9. Tests
 ## 9.1. Unit Tests
