@@ -6,9 +6,11 @@ Unified home is a single page application that delivers a dynamic landing page f
 
 A Pueblo widget is a UI component that is delivered by the Pueblo application for any home experience. It provides value to the end user by ensuring that their landing experience is relevant and efficient, such as by providing faster ways to jump into work, the ability to view recent activity and the delivery of learn content from Experience League. A pueblo widget should fit into the quarry dashboard framework, meaning that it should be wrapped in a quarry dashboard widget and adhere to the [spectrum design guidelines](https://spectrum-patterns.corp.adobe.com/page/ec-dashboard-widget/) for widgets.
 
-# 2. Why Should You Contribute a Widget?
+# 2. Why use Unified Home?
 
 A good home experience can transform how a customer uses your product. It can help a user to jump back into their work where they left off, figure out where to start when they receive access to a new product, or learn about product features and upcoming adobe events.
+
+Using unified home to deliver your app's experience.
 
 The recommended approach to widget creation is to contribute your widget to the shared `pueblo-widgets` package in quarry. Contributing a widget to @quarry-connected gives your widget DXUE visibility and means that the widget can be used by both unified home and any other application that may need it.
 
