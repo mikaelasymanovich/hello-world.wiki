@@ -39,9 +39,9 @@ const myAppsConfig: Solution = {
 }
 export default myAppsConfig;
 ```
-Consult the (unified shell docs)[https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/intro/] for more information about configurations. Specifically (this section)[https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/development/query-params#shell_devmode] describes how to run a config locally that hasn't been merged yet.
+Consult the [unified shell docs](https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/intro/) for more information about configurations. Specifically [this section](https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/development/query-params#shell_devmode) describes how to run a config locally that hasn't been merged yet.
 
-Add an entry `my-app-id: []` (here)[https://git.corp.adobe.com/exc/pueblo/blob/main/src/home/workhubLists.ts] and run pueblo and you should see a blank home page rendered with the welcome message. Time to add some widgets!
+Add an entry `my-app-id: []` [here](https://git.corp.adobe.com/exc/pueblo/blob/main/src/home/workhubLists.ts) and run pueblo and you should see a blank home page rendered with the welcome message. Time to add some widgets!
 
 # 6. Developing - Contributing a widget
 New widgets that will be used by pueblo should live in widgets folder within pueblo.
