@@ -79,7 +79,7 @@ Synthetic checks in New Relic monitor the health of this service. When your appl
 PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo and it is possible the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change. To help facilitate this coordination, please fill out the "CSO" section of your documentation page with the contacts and procedure if your widget breaks in production.
 
 # 12. Documentation
-Should there be documentation?
+Documentation lives in the `docs` folder. If you use `yarn generate` a docs mdx file will be created for your widget automatically. Otherwise, please add a file to the docs folder with an overview of the widget.
 
 # 13. Support For the Contributors
 If you need help, please ask your question in the #pueblo slack channel or reach out to the code owners yourself. If your question is better asked in person, please join the Unified Shell office hours on Thursdays at 9AM PST. Reach out in #unified-shell if you need to be invited to the meeting.
