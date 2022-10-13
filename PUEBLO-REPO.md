@@ -24,7 +24,7 @@ Interested in leveraging unified home? Set up a meeting with `@doten` `@symanovi
 3. Setup your local dev by following the steps [here](https://git.corp.adobe.com/exc/pueblo#development).
 
 # 5. Developing - Running your app
-Creating a new home page using pueblo requires adding a new config to [unified-shell](https://git.corp.adobe.com/exc/unified-shell/tree/master/packages/unified-shell/src/js/solutions). Your apps home page configuration should inherit from the (pueblo base)[https://git.corp.adobe.com/exc/unified-shell/blob/master/packages/unified-shell/src/js/solutions/pueblo.ts].
+Creating a new home page using pueblo requires adding a new config to [unified-shell](https://git.corp.adobe.com/exc/unified-shell/tree/master/packages/unified-shell/src/js/solutions). Your apps home page configuration should inherit from the [pueblo base](https://git.corp.adobe.com/exc/unified-shell/blob/master/packages/unified-shell/src/js/solutions/pueblo.ts).
 
 The minimum configuration required to get a pueblo app up and running locally looks like this:
 ```
