@@ -53,6 +53,8 @@ yarn generate
 The script will prompt you for the name of your widget and autogenerate files for your widget in the src, tests, and docs folders. In the src folder `yarn generate` creates 2 files, YourWidgetName.tsx and index.tsx. YourWidgetName.tsx should contain the code for your widget.
 index.tsx should lazy load the widget and export a function that makes any calls for props your component needs before it dynamically renders the widget.
 
+To get your widgets rendering on a home page import your "get widget" function [here](https://git.corp.adobe.com/exc/pueblo/blob/main/src/home/widgetDirectory.ts) and add it to the list of widgets corresponding to your app id [here](https://git.corp.adobe.com/exc/pueblo/blob/main/src/home/workhubLists.ts).
+
 **Tips**
 1. You should only make async requests before rendering the widget if the widget conditionally hides. Otherwise, render the widget with a spinner or ghost loader and then show content as it becomes available. 
 2. If you need to share classes across components, consider making the class a singleton so multiple widgets don't instantiate the same class.
