@@ -70,6 +70,7 @@ To get your widgets rendering on a home page import your "get widget" function [
   - Use @adobe/exc-app to log metrics to EIM including error information.
   - Include appropriate documentation updates.
   - Be performant (see #10.3)
+  - Increase the overall bundle size by a reasonable amount. All widgets should be lazy loaded and related services should be dynamically imported so that the bundle size grows marginally.
   - As a rule of thumb, widgets should show useful content to the user. If your widget has no content (i.e. it displays recent activity and the user has none), include a call to action (button or link) or hide the widget until it has content. Double check your widgets empty state with @sgould (PM for unified home) to ensure it is consistent with existing patterns.
 
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: JIRA ticket title."
@@ -82,7 +83,7 @@ If you have added a new widget, you should edit the [codeowners document](https:
 
 # 9. Deploying your widget
 
-Once your widget is merged to the pueblo repo, it will immediately be available on qa and stage. Pueblo deploys to production on Thursday afternoons in conjunction with Unified Shell. Keep in mind that widgets and related services should be dynamically loaded so that the bundle size grows marginally.
+Once your widget is merged to the pueblo repo, it will immediately be available on qa and stage. Pueblo deploys to production on Thursday afternoons in conjunction with Unified Shell.
 
 # 10. Tests
 ## 10.1. Unit Tests
