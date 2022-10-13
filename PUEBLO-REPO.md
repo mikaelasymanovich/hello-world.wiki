@@ -23,7 +23,27 @@ Interested in leveraging unified home? Set up a meeting with `@doten` `@symanovi
 2. Clone the pueblo [repository](https://git.corp.adobe.com/exc/pueblo).
 3. Setup your local dev by following the steps [here](https://git.corp.adobe.com/exc/pueblo#development).
 
-# 5. Developing - Contributing a widget
+# 5. Developing - Running your app
+Creating a new home page using pueblo requires adding a new config to [unified-shell](https://git.corp.adobe.com/exc/unified-shell/tree/master/packages/unified-shell/src/js/solutions). Your apps home page configuration should inherit from the (pueblo base)[https://git.corp.adobe.com/exc/unified-shell/blob/master/packages/unified-shell/src/js/solutions/pueblo.ts].
+
+The minimum configuration required to get a pueblo app up and running locally looks like this:
+```
+import {puebloBaseConfig} from './pueblo';
+import {Solution} from '@exc/core/src/models/Solution';
+
+const myAppsConfig: Solution = {
+  ...puebloBaseConfig,
+  name: 'My Apps Name',
+  appId: 'my-app-id',
+  path: 'my-app/home'
+}
+export default myAppsConfig;
+```
+Consult the (unified shell docs)[https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/intro/] for more information about configurations. Specifically (this section)[https://git.corp.adobe.com/pages/exc/unified-shell-docs/docs/development/query-params#shell_devmode] describes how to run a config locally that hasn't been merged yet.
+
+Add an entry `my-app-id: []` (here)[https://git.corp.adobe.com/exc/pueblo/blob/main/src/home/workhubLists.ts] and run pueblo and you should see a blank home page rendered with the welcome message. Time to add some widgets!
+
+# 6. Developing - Contributing a widget
 New widgets that will be used by pueblo should live in widgets folder within pueblo.
 
 To speed up the development process, we've included a script to generate the minimum files required for a new widget.
@@ -37,7 +57,7 @@ index.tsx should lazy load the widget and export a function that makes any calls
 1. You should only make async requests before rendering the widget if the widget conditionally hides. Otherwise, render the widget with a spinner or ghost loader and then show content as it becomes available. 
 2. If you need to share classes across components, consider making the class a singleton so multiple widgets don't instantiate the same class.
 
-# 6. Coding Guidelines
+# 7. Coding Guidelines
 - File a JIRA ticket associated with your widget containing a detailed description of the task, relevant epic links, and documentation links. If it is a bug, clearly outline the steps to reproduce it.
 - All code changes should:
   - Adhere to our lint by running `yarn lint`.
@@ -47,44 +67,44 @@ index.tsx should lazy load the widget and export a function that makes any calls
   - Include >=90% test coverage.
   - Use @adobe/exc-app to log metrics to EIM including error information.
   - Include appropriate documentation updates.
-  - Be performant (see #9.3)
+  - Be performant (see #10.3)
   - As a rule of thumb, widgets should show useful content to the user. If your widget has no content (i.e. it displays recent activity and the user has none), include a call to action (button or link) or hide the widget until it has content. Double check your widgets empty state with @sgould (PM for unified home) to ensure it is consistent with existing patterns.
 
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: JIRA ticket title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
 
-# 7. PR Review Process
+# 8. PR Review Process
 The pueblo team (`@symanovi` `@doten`) are the codeowners of the pueblo repository, and therefore, an approving review is required before any code can be merged. That being said, a member from your scrum team should always review and approve the pull request first.
 
 If you have added a new widget, you should edit the [codeowners document](https://git.corp.adobe.com/frontend/quarry/blob/main/CODEOWNERS) with the path to your component, i.e. `/packages/src/widgets/my-widget            @team-for-my-widget`
 
-# 8. Deploying your widget
+# 9. Deploying your widget
 
 Once your widget is merged to the pueblo repo, it will immediately be available on qa and stage. Pueblo deploys to production on Thursday afternoons in conjunction with Unified Shell. Keep in mind that widgets and related services should be dynamically loaded so that the bundle size grows marginally.
 
-# 9. Tests
-## 9.1. Unit Tests
+# 10. Tests
+## 10.1. Unit Tests
 As a contributor, it is your responsibility to add new tests for your feature. Test coverage for pueblo should not dip below 90%.
 
-## 9.2. Integration Tests
+## 10.2. Integration Tests
 If your application's home page is not yet live on pueblo, you can skip this section. Integration tests for pueblo are written in cypress and leverage spa-pipeline's [automation framework](https://git.corp.adobe.com/exc/exc-automation-framework). They are run against experience-stage. The tests live in the pueblo [repo](https://git.corp.adobe.com/exc/pueblo/tree/main/cypress/integration) and test the home pages and widgets of applications running on pueblo. Once your widget has been added to a home page, it is up to you to write integration tests that test the widget. To run integration tests against localhost change this line https://git.corp.adobe.com/exc/pueblo/blob/main/cypress.json#L2 and run `yarn cypress:open`.
 
-## 9.3. Performance
+## 10.3. Performance
 Widgets should be built in a way that optimizes performance and avoids a cumulative layout shift on load. If your widget needs to make network calls, build the widget in such a way that it will not block the page load (i.e. ghost loading or add a spinner/loading state to the widget). If your widget needs to block page load entirely (e.g. the widget conditionally shows based on a network call), discuss with the #pueblo team what the best options are.
 
 To avoid a performance hit for slower loading widgets, Unified shell can prefetch the data and pass it to the widget via the optional `data` prop. This allows the data to be fetched as soon as shell has the essential information to make a network call (such as user profile and ims token). Since we cache prefetched data, it should be available even quicker on subsequent page loads. Contact a #pueblo team member to pursue this option.
 
-# 10. Monitoring
+# 11. Monitoring
 Synthetic checks in New Relic monitor the health of this service. When your application goes live on pueblo, you should work with a #pueblo team member to ensure that scripts are added to New Relic to monitor the availability of your widgets and home page.
 
-# 11. Production Support - 
+# 12. Production Support - 
 PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo and it is possible the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change. To help facilitate this coordination, please fill out the "CSO" section of your documentation page with the contacts and procedure if your widget breaks in production.
 
-# 12. Documentation
+# 13. Documentation
 Documentation lives in the `docs` folder. If you use `yarn generate` a docs mdx file will be created for your widget automatically. Otherwise, please add a file to the docs folder with an overview of the widget.
 
-# 13. Support For the Contributors
+# 14. Support For the Contributors
 If you need help, please ask your question in the #pueblo slack channel or reach out to the code owners yourself. If your question is better asked in person, please join the Unified Shell office hours on Thursdays at 9AM PST. Reach out in #unified-shell if you need to be invited to the meeting.
 
-# 14. Contribute to Improve CONTRIBUTING.md
+# 15. Contribute to Improve CONTRIBUTING.md
 This is a live document. Suggestions, improvements to the guidelines, processes outlined here are always welcome! Please issue a pull requests to make changes to this document.
