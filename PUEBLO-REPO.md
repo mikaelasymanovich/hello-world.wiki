@@ -12,7 +12,7 @@ The recommended approach to widget creation is to contribute your widget to the 
 
 A good home experience can transform how a customer uses your product. It can help a user to jump back into their work where they left off, figure out where to start when they receive access to a new product, or learn about product features and upcoming adobe events. Leveraging pueblo means that apps can avoid duplicative work to create a home page and ensure a uniform look and feel to other experience cloud applications.
 
-Interested in leveraging unified home? Setup a meeting with @doten @symanovi and @sgound to discuss your use case.
+Interested in leveraging unified home? Setup a meeting with `@doten` `@symanovi` and `@sgould` to discuss your use case.
 
 # 3. List of Related Repositories
 - https://git.corp.adobe.com/exc/pueblo - Contains the code for the home application which runs at multiple routes (`/home`, `/journey-optimizer/home`). Widgets live here in [src/widgets](https://git.corp.adobe.com/exc/pueblo/tree/main/src/widgets)
