@@ -26,11 +26,14 @@ New widgets that will be used by pueblo should live in widgets folder within pue
 
 To speed up the development process, we've included a script to generate the minimum files required for a new widget.
 ```
-cd packages/@quarry-connected/pueblo-widgets
 yarn generate
-// HEREEEE
 ```
-The script will prompt you for the name of your widget and autogenerate files for your widget in the src, tests, stories, and docs folders.
+The script will prompt you for the name of your widget and autogenerate files for your widget in the src, tests, and docs folders. In the src folder `yarn generate` creates 2 files, YourWidgetName.tsx and index.tsx. YourWidgetName.tsx should contain the code for your widget.
+index.tsx should lazy load the widget and export a function that makes any calls for props your component needs before it dynamically renders the widget.
+
+**Tips**
+1. You should only make async requests before rendering the widget if the widget conditionally hides. Otherwise, render the widget with a spinner or ghost loader and then show content as it becomes available. 
+2. If you need to share classes across components, consider making the class a singleton so multiple widgets don't instantiate the same class.
 
 # 6. Coding Guidelines
 - File a JIRA ticket associated with your widget containing a detailed description of the task, relevant epic links, and documentation links. If it is a bug, clearly outline the steps to reproduce it.
@@ -43,7 +46,7 @@ The script will prompt you for the name of your widget and autogenerate files fo
   - Use @adobe/exc-app to log metrics to EIM including error information.
   - Include appropriate documentation updates.
   - Be performant (see #9.3)
-  - NO EMPTY WIDGETS? NO LAYOUT SHIFTS?
+  - As a rule of thumb, widgets should show useful content to the user. If your widget has no content (i.e. it displays recent activity and the user has none), include a call to action (button or link) or hide the widget until it has content. Double check your widgets empty state with @sgould (PM for unified home) to ensure it is consistent with existing patterns.
 
 - Once you have created a new widget or made a change that adheres to these code standards, issue a pull request for your changes. Make sure the pull request title matches the "JIRA-ID: JIRA ticket title."
 - Code reviewers will be automatically assigned to your PR. You are encouraged to tag any additional repository maintainers via the github @name notification mechanism.
@@ -73,10 +76,7 @@ To avoid a performance hit for slower loading widgets, Unified shell can prefetc
 Synthetic checks in New Relic monitor the health of this service. When your application goes live on pueblo, you should work with a #pueblo team member to ensure that scripts are added to New Relic to monitor the availability of your widgets and home page.
 
 # 11. Production Support - 
-DOTEN: Should we have a configuration per widget that defines contacts for issues?
-
-CHANGE LOG?
-PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo and it is possible the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change. To help facilitate this coordination, please fill out the "CSO" section of your documentation page with the contacts and procedure if the widget breaks in production.
+PR reviews and test automation are expected to catch most of the issues with your change. However, by experience, we know that every new change will bring potential instability to the service. The unified shell team will be on-call for pueblo and it is possible the on-call engineers may not be fully aware of your change. In case of a production issue or a CSO, contributors agree to support the on-call engineers when the problem is likely related to their change. To help facilitate this coordination, please fill out the "CSO" section of your documentation page with the contacts and procedure if your widget breaks in production.
 
 # 12. Documentation
 Should there be documentation?
